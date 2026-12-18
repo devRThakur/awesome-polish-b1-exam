@@ -60,6 +60,7 @@ Verified against `certyfikatpolski.pl`. Live calendar download (`.ics`): [Polish
 ## Interactive Exam Simulators & Prep Tools
 - **[Pluddy](https://www.pluddyonline.com)** *(maintainer project)* - Full timed 5-module Polish B1 State Certificate and 4-module ECL B1 exam simulator with real multi-voice Polish audio, AI Red-Pen writing and speaking grading + 100%-score model rewrites, voice AI Exam Coach, and 2/7/21-day spaced-repetition Fix drills. Available in EN, PL, UK, RU, with a free 20-minute diagnostic (no sign-up) and School Edition.
 - **[PolishExams.pl](https://polishexams.pl)** - Timed B1 mock exam practice and AI feedback for written and spoken answers.
+- **[PolishReady](https://polishready.pl)** - Structured Polish B1–C2 state certification exam prep with exam-focused practice, vocabulary, and listening comprehension audio exercises (free tier available).
 - **[PolskiSprint](https://polskisprint.com)** - B1 exam task bank with interactive practice modes.
 - **[Polski.info](https://polski.info)** - Free multilingual Polish language courses from A1 to B1.
 
